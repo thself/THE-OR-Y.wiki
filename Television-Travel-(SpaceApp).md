@@ -1,4 +1,3 @@
-[Television Travel]
 Conjecture: /trajectory
 
 My phone is going to give me space today.
